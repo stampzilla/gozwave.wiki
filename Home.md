@@ -20,3 +20,5 @@ How to identify a node:
     [2014-06-02 21:09:35.632] SETDATA devices.3.data.SDK = "4.54.01"
     [2014-06-02 21:09:35.633] SETDATA devices.3.data.applicationMajor = 2 (0x00000002)
     [2014-06-02 21:09:35.633] SETDATA devices.3.data.applicationMinor = 1 (0x00000001)
+
+https://github.com/OpenZWave/open-zwave/blob/ad0d31e407aca6be328c82e58aa8b4ddcded42a4/cpp/src/command_classes/Version.cpp
